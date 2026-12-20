@@ -23,7 +23,7 @@ Reviewed: <!-- Required. One line, outcomes only: AI reviews of the final diff j
 ## 🚀 Dependencies <!-- Optional -->
 <!-- What must merge or deploy first, in order -->
 
-## 📷 Screenshots <!-- Optional -->
+## 📷 Screenshots <!-- Optional: Keep this heading with BEFORE/AFTER when the change is visible on screen, even if empty: a human pastes the images after the PR is created -->
 
 **BEFORE**
 
