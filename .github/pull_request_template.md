@@ -15,12 +15,12 @@ Reviewed: <!-- Required. One line, outcomes only: AI reviews of the final diff j
 ## 📋 Assumptions <!-- Optional -->
 <!-- One line each, only what changes whether to merge or how to QA: preconditions, guarantees relied on, known limits, what was left unverified. Out-of-scope work: link the plan -->
 
-## 👀 What a human should check in code review <!-- Optional: omit if no judgment is needed -->
-<!-- Lead with the 1–3 most consequential design decisions, especially those costly to reverse (schema, data ownership, API contracts, compatibility). Include them even if tests and AI reviews passed.
-State the proposed choice, the strongest alternative, and the trade-off. Explain why you prefer this choice, link the evidence, and ask what the reviewer should judge.
-Example: Should we snapshot the fare on each booking or reference a versioned fare table? A snapshot keeps past charges reproducible but duplicates pricing data. Does the proposed schema also support partial refunds?
-Then flag any remaining risk the diff or tests may hide, with a concrete scenario and where to look.
-Put unresolved product decisions and their owners in Assumptions, manual checks in Test case, and rollout order in Dependencies. -->
+## 👀 What a human should check in code review <!-- Optional -->
+<!-- In priority order, say what reviewers should assess about design choices that have broad impact, are costly to change, or depart from established patterns (e.g. database and API design, division of responsibilities, state management, compatibility).
+If there is no design doc, briefly explain the rationale, alternatives and trade-offs.
+
+Agree on requirements and the implementation approach with stakeholders before review. Do not leave those decisions to reviewers.
+Put verification steps in Test case and rollout order in Dependencies. -->
 
 ## ☑️ Test case <!-- Required -->
 <!-- QA steps only, one per observable claim: "<state and action> → <expected>", unlabeled; name claims that are not observable. Leave unchecked -->
