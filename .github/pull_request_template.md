@@ -15,11 +15,12 @@ Reviewed: <!-- Required. One line, outcomes only: AI reviews of the final diff j
 ## 📋 Assumptions <!-- Optional -->
 <!-- One line each, only what changes whether to merge or how to QA: preconditions, guarantees relied on, known limits, what was left unverified. Out-of-scope work: link the plan -->
 
-## 👀 What a human should check in code review <!-- Optional: omit if no specific question remains -->
-<!-- Pick 1–3 risks a reviewer could miss from the diff alone, even after tests, CI and AI review.
-For each, name the scenario, what could go wrong, and where to look. Link the relevant code or decision.
-Example: Can one tap place two calls when the schedule opens over the map? Trace both screens' subscriptions to the shared call state. The tests mount each screen separately.
-Ask questions a reviewer can answer from the code and evidence provided. Record unresolved product decisions with their owner in Assumptions, manual checks in Test case, and rollout order in Dependencies. -->
+## 👀 What a human should check in code review <!-- Optional: omit if no judgment is needed -->
+<!-- Lead with the 1–3 most consequential design decisions, especially those costly to reverse (schema, data ownership, API contracts, compatibility). Include them even if tests and AI reviews passed.
+State the proposed choice, the strongest alternative, and the trade-off. Explain why you prefer this choice, link the evidence, and ask what the reviewer should judge.
+Example: Should we snapshot the fare on each booking or reference a versioned fare table? A snapshot keeps past charges reproducible but duplicates pricing data. Does the proposed schema also support partial refunds?
+Then flag any remaining risk the diff or tests may hide, with a concrete scenario and where to look.
+Put unresolved product decisions and their owners in Assumptions, manual checks in Test case, and rollout order in Dependencies. -->
 
 ## ☑️ Test case <!-- Required -->
 <!-- QA steps only, one per observable claim: "<state and action> → <expected>", unlabeled; name claims that are not observable. Leave unchecked -->
