@@ -15,6 +15,13 @@ Reviewed: <!-- Required. One line, outcomes only: AI reviews of the final diff j
 ## 📋 Assumptions <!-- Optional -->
 <!-- One line each, only what changes whether to merge or how to QA: preconditions, guarantees relied on, known limits, what was left unverified. Out-of-scope work: link the plan -->
 
+## 👀 What a human should check in code review <!-- Optional -->
+<!-- In priority order, say what reviewers should assess in:
+- design choices that have broad impact, are costly to change, or depart from established patterns
+- database and API design, division of responsibilities, state management, compatibility
+- payment, PII, security, schema, migration
+If there is no design doc, briefly explain the rationale, alternatives and trade-offs. -->
+
 ## ☑️ Test case <!-- Required -->
 <!-- QA steps only, one per observable claim: "<state and action> → <expected>", unlabeled; name claims that are not observable. Leave unchecked -->
 
