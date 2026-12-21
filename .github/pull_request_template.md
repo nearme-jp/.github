@@ -16,7 +16,10 @@ Reviewed: <!-- Required. One line, outcomes only: AI reviews of the final diff j
 <!-- One line each, only what changes whether to merge or how to QA: preconditions, guarantees relied on, known limits, what was left unverified. Out-of-scope work: link the plan -->
 
 ## 👀 What a human should check in code review <!-- Optional -->
-<!-- In priority order, say what reviewers should assess about design choices that have broad impact, are costly to change, or depart from established patterns (e.g. database and API design, division of responsibilities, state management, compatibility).
+<!-- In priority order, say what reviewers should assess in:
+- design choices that have broad impact, are costly to change, or depart from established patterns
+- database and API design, division of responsibilities, state management, compatibility
+- payment, PII, security, schema, migration
 If there is no design doc, briefly explain the rationale, alternatives and trade-offs.
 
 Agree on requirements and the implementation approach with stakeholders before review. Do not leave those decisions to reviewers.
