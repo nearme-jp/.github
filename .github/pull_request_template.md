@@ -20,6 +20,8 @@ Reviewed: <!-- Required. One line, outcomes only: AI reviews of the final diff j
 - design choices that have broad impact, are costly to change, or depart from established patterns
 - database and API design, division of responsibilities, state management, compatibility
 - payment, PII, security, schema, migration
+Only points where a wrong call would cause an incident or costly rework; leave the rest out.
+Agree on requirements and the implementation approach with stakeholders before review. Do not leave those decisions to reviewers.
 If there is no design doc, briefly explain the rationale, alternatives and trade-offs. -->
 
 ## ☑️ Test case <!-- Required -->
