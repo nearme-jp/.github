@@ -20,10 +20,7 @@ Reviewed: <!-- Required. One line, outcomes only: AI reviews of the final diff j
 - design choices that have broad impact, are costly to change, or depart from established patterns
 - database and API design, division of responsibilities, state management, compatibility
 - payment, PII, security, schema, migration
-If there is no design doc, briefly explain the rationale, alternatives and trade-offs.
-
-Agree on requirements and the implementation approach with stakeholders before review. Do not leave those decisions to reviewers.
-Put verification steps in Test case and rollout order in Dependencies. -->
+If there is no design doc, briefly explain the rationale, alternatives and trade-offs. -->
 
 ## ☑️ Test case <!-- Required -->
 <!-- QA steps only, one per observable claim: "<state and action> → <expected>", unlabeled; name claims that are not observable. Leave unchecked -->
