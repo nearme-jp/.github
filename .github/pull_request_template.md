@@ -30,7 +30,7 @@ If there is no design doc, briefly explain the rationale, alternatives and trade
 - [ ]
 
 ## 🚀 Dependencies <!-- Optional -->
-<!-- What must merge or deploy first, in order -->
+<!-- What must merge or deploy first, in order. Link each PR as owner/repo#number or a full URL -->
 
 ## 📷 Screenshots <!-- Optional: Keep this heading with BEFORE/AFTER when the change is visible on screen, even if empty: a human pastes the images after the PR is created -->
 
